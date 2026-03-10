@@ -60,7 +60,7 @@ function calcOrder() {
    orderForm.elements.initialCost.value = formatUSCurrency(initialCost);
 
    // Retrieve the cost of the user's protection plan
-   var pCost = Number(document.querySelector('input[name="protection"]:checked').value);
+   var pCost = Number(document.querySelector('input[name="protection"]:checked').value) * quantity;
    orderForm.elements.protectionCost.value = formatNumber(pCost, 2);
 
    // Calculate the order subtotal
